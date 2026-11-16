@@ -5,6 +5,8 @@ import streamlit as st
 from PIL import Image
 from streamlit_drawable_canvas import st_canvas
 
+import utils.transport
+import utils.session
 st.set_page_config(page_title="Digit Recognizer", page_icon="✏️")
 
 
